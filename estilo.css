@@ -1,0 +1,68 @@
+.caja-grid{
+    background-color: green;
+    padding: 10px;
+    font-size: 25px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+}
+.caja-grid .a{
+    background-color: rgb(0, 41, 128);
+    grid-column: 1/4;
+    margin: 10px ;
+}
+.caja-grid .b{
+background-color: rgb(128, 126, 0);
+padding: 10px;
+grid-column: 1/2;
+grid-row: 2/5;
+margin: 10px;
+}
+.caja-grid .c{
+background-color: red;
+padding: 10px;
+grid-column: 2/3;
+grid-row: 2/5;
+margin: 10px;
+}
+.caja-grid .d{
+background-color: yellow;
+padding: 10px;
+grid-column: 3/3;
+grid-row: 2/5;
+margin: 10px;
+}
+.caja-grid .e{
+    background-color: violet;
+    padding: 10px;
+    grid-column: 1/4;
+    margin: 10px;
+}
+.caja{
+    background-color: yellow;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+}
+.caja .z{
+    background-color: greenyellow;
+    margin: 5px;
+    border: 4px;
+    border-style: solid;
+    border-color: black;
+    color: red;
+    font-size: 50px;
+    width: 200px;
+    height: 200px;
+}
+img{
+    width: 200px;
+    height: 200px;
+}
+*{
+    border-color: darkblue;
+}
